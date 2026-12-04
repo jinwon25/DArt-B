@@ -72,11 +72,11 @@ SELECT REGEXP_REPLACE('abc def ghi', '[a-z]+', 'X', 1, 3); -- 결과: 'abc def X
 ```
 
 **REGEXP_SUBSTR()**
-- 일치하는 부분 문자열 반환.
+- 일치하는 부분 문자열 반환. [MySQL 8.0 정규표현식 문서](https://dev.mysql.com/doc/refman/8.0/en/regexp.html#function_regexp-substr)
 
 **옵션:**
 - `pos`: 검색 시작 위치 (기본값: 1)
-- `occurrence`: 몇 번째 일치를 치환할지 (기본값: 0 → 전부 치환)
+- `occurrence`: 몇 번째 일치 항목을 반환할지 (기본값: 1 → 첫 번째 일치)
 - `match_type`: 대소문자 구분 등 매칭 옵션 (`c`, `i`, `m` 등)
 
 ```sql
